@@ -16,6 +16,6 @@ linters:
 #     use:
 #       - WIRE_JSON
 breaking:
-  baseline: git:main
+  baseline: main
   categories: [WIRE_JSON]
   ignore_unstable: true

@@ -35,7 +35,7 @@ version: v1
 linters:
   default: STANDARD
 breaking:
-  baseline: git:main
+  baseline: main
   categories: [WIRE_JSON]
 ```
 

@@ -10,7 +10,7 @@ Enable the standard preset rather than hand-picking rules.
 # easyp.yaml
 version: v1
 linters:
-  default: STANDARD   # MINIMAL + BASIC + DEFAULT rules; buf fallback: lint.use [STANDARD]
+  default: STANDARD   # full standard rule set (includes MINIMAL + BASIC); buf fallback: lint.use [STANDARD]
   enable:
     - COMMENTS        # doc comments on public symbols (style/comments.md)
 ```
@@ -24,8 +24,7 @@ linters:
   default: STANDARD
   disable:
     - PACKAGE_VERSION_SUFFIX   # internal-only package; versioned at the gateway
-issues:
-  exclude-rules:
+  exclude_rules:
     - path: api/legacy/**      # frozen legacy schema; rewritten in v2
       linters: [FIELD_LOWER_SNAKE_CASE]
 ```

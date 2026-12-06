@@ -20,7 +20,7 @@ Use a wire-level profile (`WIRE_JSON`, or `WIRE` when JSON is never used) for ru
 # easyp.yaml
 version: v1
 breaking:
-  baseline: git:main        # default for `easyp breaking`; --against overrides
+  baseline: main            # default for `easyp breaking`; --against overrides
   categories: [WIRE_JSON]   # FILE (default) | PACKAGE | WIRE_JSON | WIRE
   ignore_unstable: true     # v1alpha1 / v1beta1 packages may still change
 ```

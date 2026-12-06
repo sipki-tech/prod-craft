@@ -10,19 +10,19 @@ Declare every plugin in one generation config so a single command produces the f
 # easyp.gen.yaml — sources come from protobuf.mod (roots api); dependencies are import-only
 version: v1
 plugins:
-  - remote: plugins.beta.easyp.tech/protocolbuffers/go
+  - remote: plugins.easyp.tech/protocolbuffers/go
     version: v1.36.11
     out: api
     opts: { paths: source_relative }
-  - remote: plugins.beta.easyp.tech/grpc/go
+  - remote: plugins.easyp.tech/grpc/go
     version: v1.6.2
     out: api
     opts: { paths: source_relative, require_unimplemented_servers: false }
-  - remote: plugins.beta.easyp.tech/grpc-ecosystem/gateway
+  - remote: plugins.easyp.tech/grpc-ecosystem/gateway
     version: v2.29.0
     out: api
     opts: { paths: source_relative }
-  - remote: plugins.beta.easyp.tech/grpc-ecosystem/openapiv2
+  - remote: plugins.easyp.tech/grpc-ecosystem/openapiv2
     version: v2.29.0
     out: api
   # protovalidate validates at runtime (CEL) — no codegen plugin (see ../integration/protovalidate.md).
@@ -73,7 +73,7 @@ Pin each plugin to a specific version so regeneration is reproducible. EasyP v1 
 
 ```yaml
 plugins:
-  - remote: plugins.beta.easyp.tech/protocolbuffers/go
+  - remote: plugins.easyp.tech/protocolbuffers/go
     version: v1.36.11          # pinned; `remote: …/go:v1.36.11` is v0 syntax and rejected by v1
     out: api
     opts: { paths: source_relative }
